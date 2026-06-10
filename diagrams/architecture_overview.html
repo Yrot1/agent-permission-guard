@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent 权限控制系统 — 架构图</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f5f7fa; color: #333; line-height: 1.6;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white; padding: 40px 20px; text-align: center;
+        }
+        .header h1 { font-size: 28px; margin-bottom: 8px; }
+        .header p { opacity: 0.8; font-size: 14px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 30px 20px; }
+        .diagram-card {
+            background: white; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 30px; overflow: hidden;
+        }
+        .diagram-card h2 {
+            background: #f0f4ff; padding: 16px 24px; font-size: 18px;
+            border-bottom: 1px solid #e0e6f0; color: #1a1a2e;
+        }
+        .diagram-card .image-wrap {
+            padding: 20px; text-align: center; background: white;
+        }
+        .diagram-card img { max-width: 100%; height: auto; border-radius: 4px; }
+        .footer {
+            text-align: center; padding: 30px; color: #999; font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🛡️ AI Agent 权限控制系统</h1>
+        <p>三层防御模型 · RBAC + Capability · 双通道冻结 · 完整审计</p>
+    </div>
+    <div class="container">
+        <div class="diagram-card">
+            <h2>图 1：整体系统架构（三层防御模型）</h2>
+            <div class="image-wrap">
+                <img src="图_1_整体系统架构_三层防御模型.png" alt="图 1：整体系统架构（三层防御模型）" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 2：权限模型（RBAC + Capability 混合）</h2>
+            <div class="image-wrap">
+                <img src="图_2_权限模型_RBAC_Capability_混合.png" alt="图 2：权限模型（RBAC + Capability 混合）" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 3：冻结机制（双通道设计）</h2>
+            <div class="image-wrap">
+                <img src="图_3_冻结机制_双通道设计.png" alt="图 3：冻结机制（双通道设计）" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 4：审计日志系统</h2>
+            <div class="image-wrap">
+                <img src="图_4_审计日志系统.png" alt="图 4：审计日志系统" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 5：完整请求处理流程（核心数据流）</h2>
+            <div class="image-wrap">
+                <img src="图_5_完整请求处理流程_核心数据流.png" alt="图 5：完整请求处理流程（核心数据流）" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 6：系统组件关系（类图）</h2>
+            <div class="image-wrap">
+                <img src="图_6_系统组件关系_类图.png" alt="图 6：系统组件关系（类图）" loading="lazy">
+            </div>
+        </div>
+        <div class="diagram-card">
+            <h2>图 7：部署架构（多实例场景）</h2>
+            <div class="image-wrap">
+                <img src="图_7_部署架构_多实例场景.png" alt="图 7：部署架构（多实例场景）" loading="lazy">
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>AI Agent 权限控制系统 · 架构设计图</p>
+    </div>
+</body>
+</html>
